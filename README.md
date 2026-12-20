@@ -96,4 +96,4 @@ Manual install: download `theme.css` and `manifest.json` from the latest release
 
 ## License
 
-[MIT](LICENSE)
+[MITNC-1.0](LICENSE) · https://github.com/the-shop/mitnc

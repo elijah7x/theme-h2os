@@ -96,4 +96,4 @@ brew install --cask font-poppins font-montserrat
 
 ## 许可证
 
-[MIT](LICENSE)
+[MITNC-1.0](LICENSE) · https://github.com/the-shop/mitnc
